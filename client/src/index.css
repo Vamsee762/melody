@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* optional: smooth scrolling */
+html, body, #root {
+  height: 100%;
+}
+
+/* optional: scrollbar look (won’t break anything if you keep or remove) */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb {
+  background: #3b3b4a; border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover { background: #4b4b5b; }
